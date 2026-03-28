@@ -70,3 +70,8 @@ app.use('/api' , userRoutes)
 app.listen(port, () => {
   console.log(`Server Running On Port: ${port}`);
 });
+
+
+// app.listen(port, () => {
+//     console.log(`Server Running On Port: ${port}`);
+// });
